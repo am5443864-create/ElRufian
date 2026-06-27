@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rufian Sports</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <header class="header">
+        <div class="logo">
+            <a href="#"><img src="logo.png" alt="Rufian Sports" class="brand-logo"></a>
+        </div>
+        <nav class="nav">
+            <a href="#gorras">Gorras</a>
+            <a href="#playeras">Playeras</a>
+            <a href="#tenis">Tenis</a>
+            <a href="#contacto">Contacto</a>
+        </nav>
+        <div class="cart-icon" id="cart-icon">
+            <i class="fas fa-shopping-cart"></i>
+            <span class="cart-count" id="cart-count">0</span>
+        </div>
+    </header>
+
+    <main class="main-content">
+        <section class="hero">
+            <div class="hero-content">
+                <h2>SUPERIOR PERFORMANCE</h2>
+                <p>Domina tu juego con nuestra nueva colección deportiva.</p>
+                <a href="#playeras" class="btn btn-primary">Comprar Ahora</a>
+            </div>
+        </section>
+
+        <div class="container">
+            <section id="gorras" class="category-section">
+                <h3 class="section-title">GORRAS</h3>
+                <div class="products-grid" id="gorras-grid"></div>
+            </section>
+
+            <section id="playeras" class="category-section">
+                <h3 class="section-title">PLAYERAS</h3>
+                <div class="products-grid" id="playeras-grid"></div>
+            </section>
+
+            <section id="tenis" class="category-section">
+                <h3 class="section-title">TENIS</h3>
+                <div class="products-grid" id="tenis-grid"></div>
+            </section>
+        </div>
+
+        <section id="contacto" class="contact-section">
+            <div class="container contact-container">
+                <div class="contact-info">
+                    <img src="logo.png" alt="Rufian Sports" class="contact-logo">
+                    <h3>¿Tienes Dudas?</h3>
+                    <p>Contáctanos para cualquier duda sobre tus pedidos o disponibilidad de productos.</p>
+                    <div class="contact-details">
+                        <p><i class="fas fa-phone"></i> +52 55 1234 5678</p>
+                        <p><i class="fas fa-envelope"></i> soporte@rufiansports.com</p>
+                        <p><i class="fas fa-map-marker-alt"></i> Av. Deportiva 123, CDMX</p>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Nombre completo" required>
+                    <input type="email" placeholder="Correo electrónico" required>
+                    <textarea placeholder="Tu mensaje" rows="4" required></textarea>
+                    <button type="button" class="btn btn-primary" onclick="alert('Mensaje enviado. ¡Gracias por contactarnos!')">Enviar Mensaje</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-overlay" id="cart-overlay"></div>
+    <div class="cart-sidebar" id="cart-sidebar">
+        <div class="cart-header">
+            <h2>TU CARRITO</h2>
+            <button class="close-cart" id="close-cart"><i class="fas fa-times"></i></button>
+        </div>
+        <div class="cart-items" id="cart-items">
+            <!-- Items will be injected here -->
+        </div>
+        <div class="cart-footer">
+            <div class="cart-total">
+                <span>TOTAL:</span>
+                <span id="cart-total-price">$0.00</span>
+            </div>
+            <button class="btn btn-checkout">PROCEDER AL PAGO</button>
+        </div>
+    </div>
+
+    <!-- Product Modal for Size Selection -->
+    <div class="modal-overlay" id="modal-overlay"></div>
+    <div class="product-modal" id="product-modal">
+        <button class="close-modal" id="close-modal"><i class="fas fa-times"></i></button>
+        <div class="modal-content" id="modal-content">
+            <!-- Modal content injected via JS -->
+        </div>
+    </div>
+
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/525512345678" target="_blank" class="whatsapp-btn" aria-label="Chat on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
